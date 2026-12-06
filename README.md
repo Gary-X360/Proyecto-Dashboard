@@ -1,7 +1,7 @@
 ﻿# P-Xdrill LTDA
 # 🚀 Dashboard IoT X-DRILL LTDA
 
-> **Proyecto Final de Carrera** | Técnico en Análisis y Programación Computacional (IACC)
+> **Proyecto Final de Carrera** | Estudiante en Técnico de Análisis y Programación Computacional
 
 Sistema web de monitoreo en tiempo real diseñado para optimizar la recuperación de testigos de roca en formaciones fracturadas, enfocado en las necesidades operativas de la minería del cobre (Región de Antofagasta, Chile).
 
